@@ -1,0 +1,34 @@
+# ── Qt / C++ 编译产物 ──
+build/
+bin/
+*.o
+*.obj
+*.moc
+*.rcc
+*.exe
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# ── Qt Creator 用户配置 ──
+*.pro.user
+*.pro.user.*
+
+# ── 数据目录 (运行时生成) ──
+data/*.csv
+!data/.gitkeep
+
+# ── IDE ──
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Claude Code ──
+.claude/
+
+# ── OS ──
+Thumbs.db
+.DS_Store
+desktop.ini

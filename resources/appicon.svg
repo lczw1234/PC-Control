@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d2ff"/>
+      <stop offset="100%" style="stop-color:#3a7bd5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景圆角矩形 -->
+  <rect x="8" y="8" width="240" height="240" rx="48" ry="48" fill="url(#bg)"/>
+
+  <!-- WiFi 信号弧线 -->
+  <g transform="translate(128,148)" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round">
+    <!-- 第三层（外） -->
+    <path d="M-52,-48 A72,72 0 0,1 52,-48" opacity="0.5"/>
+    <!-- 第二层（中） -->
+    <path d="M-35,-30 A50,50 0 0,1 35,-30" opacity="0.75"/>
+    <!-- 第一层（内） -->
+    <path d="M-18,-14 A28,28 0 0,1 18,-14" opacity="1"/>
+    <!-- 中心点 -->
+    <circle cx="0" cy="4" r="6" fill="#fff" stroke="none"/>
+  </g>
+
+  <!-- IoT 芯片/主板装饰 -->
+  <g transform="translate(128,68)">
+    <rect x="-24" y="-16" width="48" height="32" rx="6" fill="none" stroke="#fff" stroke-width="3" opacity="0.7"/>
+    <!-- 芯片引脚 -->
+    <line x1="-12" y1="-16" x2="-12" y2="-26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <line x1="0" y1="-16" x2="0" y2="-26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <line x1="12" y1="-16" x2="12" y2="-26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <line x1="-12" y1="16" x2="-12" y2="26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <line x1="0" y1="16" x2="0" y2="26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <line x1="12" y1="16" x2="12" y2="26" stroke="#fff" stroke-width="3" opacity="0.5"/>
+    <!-- 芯片内部小点 -->
+    <circle cx="0" cy="0" r="4" fill="url(#glow)" opacity="0.8"/>
+  </g>
+</svg>

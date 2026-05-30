@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <style>
+      .icon { fill: none; stroke: #2d6a4f; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <!-- 放大镜 -->
+  <circle class="icon" cx="10" cy="10" r="6"/>
+  <line class="icon" x1="14.5" y1="14.5" x2="20" y2="20"/>
+  <!-- 减号 -->
+  <line class="icon" x1="7" y1="10" x2="13" y2="10"/>
+</svg>

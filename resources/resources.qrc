@@ -1,0 +1,9 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/">
+    <file>appicon.svg</file>
+    <file>zoom_in.svg</file>
+    <file>zoom_out.svg</file>
+    <file>reset.svg</file>
+    <file>dropdown_arrow.svg</file>
+</qresource>
+</RCC>
